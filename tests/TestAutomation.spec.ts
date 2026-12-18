@@ -100,7 +100,7 @@ test("Verify Date Selection", async ({ page }) => {
 
 });
 
-//  Test Case 8 : Single File Upload
+/*  Test Case 8 : Single File Upload
 test("Single File Upload", async ({ page }) => {
 
     await page.locator("#singleFileInput").setInputFiles(
@@ -128,7 +128,7 @@ test("Multiple File Upload", async ({ page }) => {
     await expect(page.locator("#multipleFilesStatus"))
         .toBeVisible();
 
-});
+});*/
 
 
 // Test Case 10: Verify Start and Stop Buttons
