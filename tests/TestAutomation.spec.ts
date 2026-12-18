@@ -104,13 +104,13 @@ test("Verify Date Selection", async ({ page }) => {
 test("Single File Upload", async ({ page }) => {
 
     await page.locator("#singleFileInput").setInputFiles(
-        "C:/Users/LAPTOP/OneDrive/Documents/notes.docx"
-    );
+""C:\Users\LAPTOP\OneDrive\Documents\e-Nomination_Gokila.pdf"
+        );
 
     await page.locator("//button[@type='submit'][1]").click();
 
     await expect(page.locator("#singleFileStatus"))
-        .toContainText("notes.docx");
+        .toContainText("Gokila.docx");
 
 });
 
@@ -118,8 +118,9 @@ test("Single File Upload", async ({ page }) => {
 test("Multiple File Upload", async ({ page }) => {
 
     await page.locator("#multipleFilesInput").setInputFiles([
-        "C:/Users/LAPTOP/OneDrive/Documents/notes.docx",
-        "C:/Users/LAPTOP/OneDrive/Documents/sample.pdf"
+        "C:\Users\LAPTOP\OneDrive\Documents\e-Nomination_Gokila.pdf",
+        "C:\Users\LAPTOP\OneDrive\Documents\e-Nomination_Gokila.pdf",
+        "C:\Users\LAPTOP\OneDrive\Documents\Syallbus.xlsx"
     ]);
 
     await page.locator("//button[@type='submit'][2]").click();
