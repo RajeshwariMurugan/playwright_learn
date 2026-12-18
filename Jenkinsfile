@@ -19,21 +19,21 @@ pipeline {
         stage('Install Dependencies') {
             steps {
                 echo 'Installing Playwright packages'
-                sh 'npm ci'
+                bat 'npm ci'
             }
         }
 
         stage('Install Browsers') {
             steps {
                 echo 'Installing Playwright browsers'
-                sh 'npx playwright install --with-deps'
+                bat 'npx playwright install --with-deps'
             }
         }
 
         stage('Run Playwright Tests') {
             steps {
                 echo 'Executing automation test cases'
-                sh 'npx playwright test'
+                bat 'npx playwright test'
             }
         }
     }
@@ -55,7 +55,7 @@ pipeline {
                         allowMissing: true
                     ])
 
-                    sh 'zip -r playwright-report.zip playwright-report'
+                    bat 'zip -r playwright-report.zip playwright-report'
 
                 }
             }
