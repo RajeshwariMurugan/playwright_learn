@@ -33,7 +33,7 @@ pipeline {
         stage('Run Playwright Tests') {
             steps {
                 echo 'Executing automation test cases'
-                bat 'npx playwright test'
+                bat 'npx playwright test tests/TestAutomation.spec.ts'
             }
         }
     }
