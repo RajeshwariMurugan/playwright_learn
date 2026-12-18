@@ -104,7 +104,7 @@ test("Verify Date Selection", async ({ page }) => {
 test("Single File Upload", async ({ page }) => {
 
     await page.locator("#singleFileInput").setInputFiles(
-""C:\Users\LAPTOP\OneDrive\Documents\e-Nomination_Gokila.pdf"
+"C:\Users\LAPTOP\OneDrive\Documents\e-Nomination_Gokila.pdf"
         );
 
     await page.locator("//button[@type='submit'][1]").click();
